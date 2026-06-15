@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隱私政策 — matrix-aitoearn-meta</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft JhengHei", sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      line-height: 1.8;
+      color: #1a1a1a;
+    }
+    h1 { color: #1877F2; border-bottom: 2px solid #1877F2; padding-bottom: 10px; }
+    h2 { color: #1877F2; margin-top: 30px; }
+    .updated { color: #666; font-size: 0.9em; }
+    code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <h1>隱私政策</h1>
+  <p class="updated">最後更新日期：2026-06-15</p>
+  <p>應用程式名稱：<code>matrix-aitoearn-meta</code>（Meta for Developers App ID: <code>2287728608426374</code>）</p>
+  <p>應用程式擁有者：Eric (jcbluenose131)</p>
+
+  <h2>1. 我們收集的資料</h2>
+  <p>當您使用 <code>matrix-aitoearn-meta</code> 透過 Facebook 登入並連結您的 Instagram Business 帳號時，本應用程式會透過 Meta Graph API 取得以下資料：</p>
+  <ul>
+    <li>您的 Facebook 公開基本資料（姓名、頭像、Email）</li>
+    <li>您管理的 Facebook 粉絲專頁（Cereal Vietnam）的 Page ID、Page Access Token</li>
+    <li>您連結的 Instagram Business 帳號 ID、User ID、長期 Access Token</li>
+  </ul>
+
+  <h2>2. 我們如何使用資料</h2>
+  <p>收集到的資料<strong>僅用於</strong>下列目的：</p>
+  <ul>
+    <li>透過 Meta Graph API 自動發佈您授權的內容（影片、貼文、Reel）到您管理的 Facebook 粉絲專頁和 Instagram Business 帳號</li>
+    <li>透過 Meta Webhooks 接收您粉絲專頁的訊息通知（已開啟 Webhooks 時）</li>
+    <li>透過 Shlink 短網址服務追蹤您發佈內容的點擊數據（變現分析）</li>
+  </ul>
+
+  <h2>3. 我們<strong>不會</strong>做的事</h2>
+  <ul>
+    <li>❌ 不會將您的資料出售給第三方</li>
+    <li>❌ 不會將您的資料用於發文以外的任何目的（不做廣告投放、不做用戶行為分析、不做個人化推薦）</li>
+    <li>❌ 不會在您不知情的情況下存取您的個人訊息、私人照片、好友名單</li>
+    <li>❌ 不會代其他用戶發文（單一用戶、單一帳號、單一 Page 的個人內容分發工具）</li>
+  </ul>
+
+  <h2>4. 資料儲存與保護</h2>
+  <ul>
+    <li>Access Token、Refresh Token 儲存於本地 MongoDB（<code>aitoearn-selfhost</code> 自架服務器，不對外公開）</li>
+    <li>Token 採用 at-rest 加密（aitoearn-electron 預設配置）</li>
+    <li>應用程式為「個人內容分發」用途，僅授權用戶（Eric）可存取</li>
+  </ul>
+
+  <h2>5. 您的權利</h2>
+  <p>您隨時可以：</p>
+  <ul>
+    <li>撤銷授權：前往 <a href="https://www.facebook.com/settings?tab=business_tools" target="_blank">Facebook 設定 → 商業整合</a> 移除 <code>matrix-aitoearn-meta</code></li>
+    <li>刪除資料：撤銷授權後，所有相關 Token 將在 30 天內自動失效</li>
+    <li>聯絡擁有者：透過下方 Email 提出個資相關請求</li>
+  </ul>
+
+  <h2>6. Meta 平台條款</h2>
+  <p>本應用程式遵守 <a href="https://developers.facebook.com/terms" target="_blank">Meta Platform Terms</a> 與 <a href="https://www.facebook.com/policy.php" target="_blank">Facebook 資料政策</a>。</p>
+
+  <h2>7. 聯絡方式</h2>
+  <p>Email：<code>jcbluenose131@gmail.com</code></p>
+  <p>應用程式擁有者：Eric</p>
+
+  <hr>
+  <p class="updated">本隱私政策最後更新於 2026-06-15。我們保留隨時更新本政策的權利，任何重大變更將會公告。</p>
+</body>
+</html>
